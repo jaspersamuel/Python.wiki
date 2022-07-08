@@ -1,2 +1,5 @@
-Yes, I'm an aspiring UX designer but I wish to learn some programming
-So, I started learning python
+# Hello all
+## This is Jasper an aspiring developer
+### Looking forward to collaborate on Simple python projects
+
+[LinkedIN](https://www.linkedin.com/in/jaspersamuelj/)
